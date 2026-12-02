@@ -3,7 +3,7 @@
 **Imię i nazwisko:** Wojciech Regulski
 **Nr indeksu:** 337612
 **Środowisko:** Docker, Apache 2.4.69 + mod_ssl, OpenSSL 3.5.10, curl
-**GitHub:** https://github.com/WojakR/ODSI (katalog `lab9`)  **commit:** COMMIT
+**GitHub:** https://github.com/WojakR/ODSI (katalog `lab9`)  **commit:** 6b7264c
 
 Polecenia: `README.md`. Pełne wyjścia i logi: `dowody.md`. Konfiguracja: `pliki-dla-studentow/konfiguracja/tls.conf`.
 
