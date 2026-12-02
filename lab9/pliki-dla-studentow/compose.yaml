@@ -1,0 +1,18 @@
+services:
+  web:
+    image: ochrona-danych-lab09:local
+    build: .
+    ports:
+      - "127.0.0.1:${LAB09_HTTP_PORT:-8080}:8080"
+      - "127.0.0.1:${LAB09_TLS_PORT:-8443}:8443"
+      - "127.0.0.1:${LAB09_MTLS_PORT:-9443}:9443"
+    volumes:
+      - ./konfiguracja/tls.conf:/usr/local/apache2/conf/tls.conf:ro
+      - ./pki:/pki:ro
+  narzedzia:
+    image: ochrona-danych-lab09:local
+    profiles: ["narzedzia"]
+    entrypoint: ["openssl"]
+    working_dir: /pki
+    volumes:
+      - ./pki:/pki

@@ -1,0 +1,4 @@
+.env
+pki/*.key
+pki/*.srl
+pki/**/*.key
