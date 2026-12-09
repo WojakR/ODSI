@@ -3,7 +3,7 @@
 **Imię i nazwisko:** Wojciech Regulski
 **Nr indeksu:** 337612
 **Język:** Python 3.14.2, `cryptography` 50.0.2, pula procesów `multiprocessing.Pool`
-**GitHub:** https://github.com/WojakR/ODSI (katalog `lab10`)  **commit:**
+**GitHub:** https://github.com/WojakR/ODSI (katalog `lab10`)  **commit:** 6d9128b
 
 Kod i komendy: `README.md`. Pełne wyjścia: `dowody.md`. AES-256, porcja 64 KiB, 4 pracowników.
 
